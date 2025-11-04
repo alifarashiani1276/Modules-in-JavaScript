@@ -1,0 +1,114 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f7f6; /* رنگ پس‌زمینه روشن */
+    direction: rtl; /* برای پشتیبانی از زبان فارسی */
+}
+
+.converter-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px;
+    max-width: 90%;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 2em;
+}
+
+p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #444;
+    font-weight: bold;
+}
+
+input[type="number"] {
+    width: calc(100% - 20px); /* عرض کامل با کمی فاصله */
+    padding: 12px 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1.1em;
+    text-align: center;
+    transition: border-color 0.3s ease;
+}
+
+input[type="number"]:focus {
+    border-color: #007bff; /* آبی روشن هنگام فوکوس */
+    outline: none;
+}
+
+button {
+    background-color: #007bff; /* آبی روشن */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 100%;
+    box-sizing: border-box; /* شامل padding و border در width */
+}
+
+button:hover {
+    background-color: #0056b3; /* آبی تیره‌تر هنگام هاور */
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.result-box {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #e9ecef; /* خاکستری روشن برای کادر نتیجه */
+    border-radius: 8px;
+    font-size: 1.2em;
+    color: #333;
+    font-weight: bold;
+}
+
+.result-box span {
+    color: #007bff; /* آبی برای نتیجه */
+    font-size: 1.3em;
+}
+
+/* برای کوچک کردن فونت در موبایل */
+@media (max-width: 600px) {
+    .converter-container {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 1.8em;
+    }
+    input, button {
+        font-size: 1em;
+        padding: 10px;
+    }
+    .result-box {
+        font-size: 1.1em;
+    }
+    .result-box span {
+        font-size: 1.2em;
+    }
+}
